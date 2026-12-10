@@ -3,7 +3,7 @@
  "package": "guardianhub",
  "version": "1.0.0",
  "title": "مكتبة guardianhub للغة APL",
- "description": "مكتبة guardianhub للغة APL. كلمات عربية للغة APL تلف حزمة guardianhub.",
+ "description": "توحيد إعدادات منصة YantramOps بأسماء عربية: قواعد البيانات ونماذج اللغة.",
  "entry": "guardianhub_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
