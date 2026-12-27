@@ -3,14 +3,15 @@
   "package": "guardianhub",
   "version": "1.0.0",
   "title": "مكتبة guardianhub للغة APL",
-  "description": "توحيد إعدادات منصة YantramOps بأسماء عربية: قواعد البيانات ونماذج اللغة. Declares click, httpcore, httpx, hvac, opentelemetry-api and pydantic-settings; fastapi and backoff were found by successive imports.",
+  "description": "توحيد إعدادات منصة YantramOps بأسماء عربية: قواعد البيانات ونماذج اللغة. Declares click, httpcore, httpx, hvac, opentelemetry-api and pydantic-settings; fastapi and backoff were found by successive imports. Declares click, httpcore, httpx, hvac, opentelemetry-api, pydantic-settings; fastapi, backoff and prometheus_client were found by successive imports.",
   "entry": "guardianhub_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
     "guardianhub",
     "fastapi",
-    "backoff"
+    "backoff",
+    "prometheus_client"
   ],
   "libraries": [],
   "keywords": [
